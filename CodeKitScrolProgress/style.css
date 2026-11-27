@@ -1,0 +1,41 @@
+:root{
+    --scrollbar-width: 0%;
+}
+
+body{
+font-family: Arial, sans-serif; 
+/* possiblement faire une "font stack" en cas de bug de chargement */
+font-size: 16px;
+line-height: 1.5;
+color: #333;
+font-weight: 400;
+margin: 0;
+}
+
+.page{
+    /*Simuler le contenu*/
+    height: 500vh;
+}
+
+.scrollbar{
+    position: fixed;
+    width: 100%;
+    height: 15px;
+    background-color: chocolate;
+}
+
+.scrollbar__progress{
+    height: 100%;
+    background-color: tomato;
+    width: var(--scrollbar-width);
+}
+/* créer une classe pour le titre */
+
+/* Mobile first */
+@media (min-width: 320px) {
+    .container {
+        font-size: 14px;    
+        /* exemple */
+    }
+}
+/* pour le responsive */

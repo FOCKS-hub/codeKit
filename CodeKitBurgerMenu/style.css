@@ -1,0 +1,35 @@
+
+.btn--menu{
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 200;
+
+}.menu{
+    background-color: #27d93f;
+    position: fixed;
+    z-index: 100;
+    width: 350px;
+    height: auto;
+    padding-top: 200px;
+    top: -100px;
+    right: -50px;
+    border-radius: 0 0 0 20px;
+    transform: rotate(-6deg);
+    transform-origin: right bottom;
+    transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+    
+}
+.menu--open{
+    transform: rotate(85deg);
+    transition: transform 0.6s cubic-bezier(0.36, 0, 0.66, -0.56);
+}
+
+
+/* position  en css :
+-relative (ne modifie pas le flux, pour les superpositions et décalages (top, right, botton, left))
+-absolute (sors du flux, poiisition par rapport au viewport, OU au premier parent positionné (relative, absolute, fixed))
+-fixed (tout pareil que le absolute, mais ne suit pas le scroll, ne peut pas être locké dans un parent) 
+pour gérer les superposition utilier "z-index", pour l'utiliser il faut que l'élément soit positionné (relative, absolute, fixed)
+-sticky (il est en relative jusqu'à ce qu'il atteigne un certain point, puis il devient fixe)
+*/

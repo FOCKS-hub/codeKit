@@ -1,0 +1,34 @@
+body{
+font-family: Arial, sans-serif; 
+/* possiblement faire une "font stack" en cas de bug de chargement */
+font-size: 16px;
+line-height: 1.5;
+color: #333;
+font-weight: 400;
+margin: 0;
+}
+
+/* créer une classe pour le titre */
+
+.slider ul{
+    list-style: none;
+    padding: 0;
+}
+
+.slider__btn button{
+    cursor: pointer;
+}
+.slider__el{
+    display: none;
+}
+.slider__el--show{
+    display: block;
+}
+/* Mobile first */
+@media (min-width: 320px) {
+    .container {
+        font-size: 14px;    
+        /* exemple */
+    }
+}
+/* pour le responsive */

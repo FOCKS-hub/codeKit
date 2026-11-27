@@ -1,0 +1,100 @@
+body{
+    font-family: sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+    color: black;   margin: 0;
+    background-color: white;
+}
+
+.menu{
+    width: 80%;
+    margin: 40px auto;
+    position: relative;
+}
+.menu__el > a{
+    text-decoration: none;
+    color: black;
+    display: inline-block;
+    padding: 20px;
+    background-color: white;
+}
+.menu__el--relative{
+    position: relative;
+}
+
+.menu__el:hover .menu__dropdown{
+    display: flex;
+    background-color: white;
+    flex-direction: column;
+}
+.menu__el:hover .menu__dropDownBigBlock{
+    display: flex;
+}
+.menu__el > a:hover{
+    color: lightpink;
+}
+.menu__el > a:focus{
+    color: lightpink;
+}
+.menu__dropDownEl{
+    padding: 5px;
+}
+
+.menu__dropDownEl a{
+    text-decoration: none;
+    color: black;
+    display: block;
+}
+
+.menu__dropDownEl > a:hover{
+    color: lightcoral;
+}
+.menu__dropDownEl > a:focus{
+    color: lightcoral;
+}
+.menu__list{
+    display: flex;
+    gap: 15px;
+    background-color: white;
+    border-radius: 6px;
+    box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.164);
+    /* Possible Inset pour mettre l'ombre à l'inérieur, X vers la droite, Y vers le bas, Valeur de flou, Décalage uniforme avant le flou */
+    list-style: none;
+    padding: 20px;
+    margin: 0;
+}
+
+.menu__dropdown{
+    display: none;
+    position: absolute;
+    list-style: none;
+    padding: 5px;
+    margin: 0;
+    box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.164);
+    width: 200px;
+    top: 67px;
+    border-radius: 0 0 6px 6px;
+}
+.menu__dropDownBigBlock{
+    display: none;
+    position: absolute;
+    background-color: white;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 0 0 6px 6px;
+    gap: 40px;
+    box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.164);
+    
+}
+.menu__dropDownBlock ul{
+    list-style: none;
+}
+.menu__dropDownBlock a{
+    color: black;
+    text-decoration: none;
+}
+.menu__dropDownBlock a:hover{
+    color: blueviolet;
+}

@@ -1,0 +1,17 @@
+.tab__menu{
+    list-style: none;
+    padding: 0%;
+    margin: 0%;
+    display: flex;
+    gap: 10px;
+}
+.tab__content{
+    display: none;
+}
+.tab__el--active a{
+    background-color: brown;
+    color: white;
+}
+.tab__content--active{
+    display: block;
+}
